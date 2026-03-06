@@ -1,0 +1,56 @@
+#Test {
+  padding: 100px 0;
+  .Test {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    h1 {
+      color: white;
+      font-weight: 700px;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    }
+  }
+  .Test_form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    input {
+      width: 450px;
+      height: 50px;
+      outline: none;
+      padding-left: 10px;
+      font-size: 19px;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    }
+    textarea {
+      width: 450px;
+      height: 100px;
+      outline: none;
+      border: none;
+      padding: 10px;
+      font-size: 16px;
+      padding: 5px 0 0 10px;
+    }
+    button {
+      width: 450px;
+      height: 35px;
+      background: grey;
+      border: none;
+      transition: 0.8s;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    }
+    button:hover {
+      background-color: bisque;
+    }
+  }
+}
